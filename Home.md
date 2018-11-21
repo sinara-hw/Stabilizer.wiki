@@ -11,3 +11,6 @@ Features:
 
 It is general purpose PID controller. Several AFE extensions are under development including high current power supply for magnets.
 
+![Stabilizer](https://github.com/sinara-hw/Stabilizer/blob/master/Stabilizer_top.PNG)
+
+
