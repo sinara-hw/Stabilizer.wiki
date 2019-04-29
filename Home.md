@@ -13,4 +13,6 @@ It is general purpose PID controller. Several AFE extensions are under developme
 
 ![Stabilizer](Stabilizer_v1.0_top_small.jpg)
 
+# Firmware
 
+* [Dual channel PID, Ethernet](https://github.com/quartiq/stabilizer)
