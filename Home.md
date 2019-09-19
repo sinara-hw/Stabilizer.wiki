@@ -16,3 +16,7 @@ It is general purpose PID controller. Several AFE extensions are under developme
 # Firmware
 
 * [Dual channel PID, Ethernet](https://github.com/quartiq/stabilizer)
+
+# AFE mezzanines
+
+[Ultra-low noise current stabilization](https://github.com/oxfordiontrapgroup/stabilizer_current_sense)
