@@ -20,4 +20,7 @@ It is general purpose PID controller. Several AFE extensions are under developme
 # AFE mezzanines
 
 [Ultra-low noise current stabilization](https://github.com/oxfordiontrapgroup/stabilizer_current_sense)
+
 [Pounder](https://github.com/sinara-hw/Pounder) - 4ch DDS and 2ch phase detector, primarily targeted at Pound-Drever-Hall locks.
+
+[Stabilizer_Piezo_Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver) - A simple 2ch piezo driver for Stabilizer.
