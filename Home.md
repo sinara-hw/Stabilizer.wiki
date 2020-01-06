@@ -4,10 +4,11 @@ Features:
 - [STM32H743ZIT6](https://www.st.com/en/microcontrollers/stm32h743zi.html) Microcontroller (Cortex M7, 400MHz)
 - Dual 16bit ADC ([LTC2310-16](https://www.analog.com/media/en/technical-documentation/data-sheets/231016f.pdf)) with x2, x5, x10 PGA (2MS/s)
 - Two 16bit DACs ([AD5542A](https://www.analog.com/media/en/technical-documentation/data-sheets/ad5512a_5542a.pdf)) with 1us settling time
-- PoE supply
+- Powered from POE, EEM or 12V supply
+- EEM connector - can be configured for upstream or downstream operation
 - 10/100Base-T Ethernet
 - Connectors and mounts for optional AFE module
-- IDC connectors for IDC-BNC extension for digital IO and microcontroller analog inputs and outputs (3× 16-bit 3.6 MSPS ADC & 2x 12-bit 1MHz DAC)
+- IDC connectors for [BNC-IDC](https://github.com/sinara-hw/BNC_IDC/wiki) breakout of microcontroller analog inputs and outputs (3× 16-bit 3.6 MSPS ADC & 2x 12-bit 1MHz DAC)
 
 ![Stabilizer](Stabilizer_v1.0_top_small.jpg)
 
