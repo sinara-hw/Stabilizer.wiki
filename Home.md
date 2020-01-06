@@ -1,21 +1,19 @@
-Stabilizer is CPU-based dual-channel fast servo.
+Stabilizer is CPU-based dual-channel fast servo (general purpose PID controller).
 It can be controlled by Kasli or work stand-alone with PoE supply.
 Features:
-- 400MHz [STM32H743ZIT6](https://www.st.com/en/microcontrollers/stm32h743zi.html)
-- dual 16bit [ADC](https://www.analog.com/media/en/technical-documentation/data-sheets/231016f.pdf) with x2, x5, x10 PGA (2MS/s)
-- 16bit AD5542A [DAC](https://www.analog.com/media/en/technical-documentation/data-sheets/ad5512a_5542a.pdf) (1us settling time)
+- [STM32H743ZIT6](https://www.st.com/en/microcontrollers/stm32h743zi.html) Microcontroller (Cortex M7, 400MHz)
+- Dual 16bit ADC ([LTC2310-16](https://www.analog.com/media/en/technical-documentation/data-sheets/231016f.pdf)) with x2, x5, x10 PGA (2MS/s)
+- Two 16bit DACs ([AD5542A](https://www.analog.com/media/en/technical-documentation/data-sheets/ad5512a_5542a.pdf)) with 1us settling time
 - PoE supply
 - 10/100Base-T Ethernet
-- connectors for optional AFE module
-- IDC connectors for IDC-BNC extension for digital IO and microcontroller analog inputs and outputs (3× 16-bit 3.6 MSPS ADC & 2x 12-bit 1MHz DAC).
-
-It is general purpose PID controller. Several AFE extensions are under development.
+- Connectors and mounts for optional AFE module
+- IDC connectors for IDC-BNC extension for digital IO and microcontroller analog inputs and outputs (3× 16-bit 3.6 MSPS ADC & 2x 12-bit 1MHz DAC)
 
 ![Stabilizer](Stabilizer_v1.0_top_small.jpg)
 
 # Firmware
 
-* [Dual channel PID, Ethernet](https://github.com/quartiq/stabilizer)
+Under development by Quartiq. Dual channel PID and Ethernet already supported. [Github](https://github.com/quartiq/stabilizer)
 
 # AFE mezzanines
 
