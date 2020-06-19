@@ -1,5 +1,11 @@
-Stabilizer is CPU-based dual-channel fast servo (general purpose PID controller).
-It can be controlled by Kasli or work stand-alone with PoE supply.
+# Stabilizer
+
+A CPU-based dual-channel fast servo (general purpose PID controller).  It can be controlled by Kasli or work stand-alone with PoE supply.
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Stabilizer/releases](https://github.com/sinara-hw/Stabilizer/releases).
+
+## Overview
+
 Features:
 - [STM32H743ZIT6](https://www.st.com/en/microcontrollers/stm32h743zi.html) Microcontroller (Cortex M7, 400MHz)
 - Dual 16bit ADC ([LTC2310-16](https://www.analog.com/media/en/technical-documentation/data-sheets/231016f.pdf)) with x2, x5, x10 PGA (2MS/s)
